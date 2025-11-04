@@ -4,9 +4,10 @@ A modern, responsive web form for recruitment/AI search workflow with React and 
 
 ## Files Included
 
-1. **RecruitmentForm.html** - Standalone HTML version (ready to use)
+1. **index.html** - Standalone HTML version (ready to use, deployed on Vercel)
 2. **RecruitmentForm.jsx** - React component version
 3. **RecruitmentForm.css** - Stylesheet for React version (already embedded in HTML)
+4. **vercel.json** - Vercel deployment configuration
 
 ## Features
 
@@ -42,12 +43,10 @@ A modern, responsive web form for recruitment/AI search workflow with React and 
 
 ### HTML Version (Standalone)
 
-1. Open `RecruitmentForm.html` in a web browser
-2. Update the webhook URL in the JavaScript section (line ~370):
-   ```javascript
-   const webhookUrl = 'YOUR_WEBHOOK_URL_HERE';
-   ```
+1. Open `index.html` in a web browser
+2. The webhook URL is already configured: `https://toobasparkai.app.n8n.cloud/webhook/hr-lead`
 3. Ensure the logo files (`Spark AI Logo-B.png` and `Spark AI Logo-W.png`) are in the same directory
+4. **For Vercel Deployment**: Just push to your repository - Vercel will automatically serve `index.html`
 
 ### React Version
 
